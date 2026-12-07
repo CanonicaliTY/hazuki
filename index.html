@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>hazuki · a little joy</title>
+  <meta name="description" content="A quiet little corner of the internet, full of floating kaomoji. Stay a while, leave a smile.">
+  <link rel="canonical" href="https://hazuki.uk/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="hazuki · a little joy">
+  <meta property="og:description" content="A quiet little corner of the internet, full of floating kaomoji.">
+  <meta property="og:url" content="https://hazuki.uk/">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="paper" aria-hidden="true"></div>
+  <div id="sky" aria-hidden="true"></div>
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="hazuki home">hazuki<span aria-hidden="true">✳</span></a>
+    <span class="header-note">a small, happy place</span>
+  </header>
+  <main>
+    <div class="welcome">
+      <p class="eyebrow">HELLO, YOU.</p>
+      <button id="hero-face" class="hero-face" type="button" aria-label="Show another kaomoji">(｡･ω･｡)</button>
+      <h1>stay a little.<br><em>smile a little.</em></h1>
+      <p class="hint">tap anywhere to leave a little joy</p>
+    </div>
+  </main>
+  <footer>
+    <span class="footer-note">a little corner of the internet<span class="footer-star" aria-hidden="true">✧</span></span>
+    <div class="controls" aria-label="Animation controls">
+      <button id="shuffle" type="button" aria-label="Show another kaomoji" title="Another smile">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m17 3 4 4-4 4M3 7h4c5 0 5 10 10 10h4m-4 4 4-4-4-4M3 17h4c2 0 3-2 4-4m3-5c1-.7 2-1 3-1h4"/></svg>
+        <span>another smile</span>
+      </button>
+      <button id="pause" type="button" aria-label="Pause floating kaomoji" aria-pressed="false" title="Pause floating kaomoji">
+        <svg id="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
+        <span id="pause-label">pause</span>
+      </button>
+    </div>
+  </footer>
+  <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+  <noscript><p class="no-script">The smiles are taking a rest. Enable JavaScript to let them float.</p></noscript>
+</body>
+</html>
